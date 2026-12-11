@@ -1,8 +1,8 @@
 # It Works on My Machine: One Line Excuse
 
-![make.fun](https://make.fun/badge/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016.svg)
-![rank](https://make.fun/badge/Richat1801/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016-entry/rank.svg)
-![reward](https://make.fun/badge/Richat1801/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016-entry/reward.svg)
+[![make.fun · u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016](https://make.fun/badge/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016.svg)](https://make.fun/bounty/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016)
+[![rank](https://make.fun/badge/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016/Richat1801/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016-entry/rank.svg)](https://make.fun/bounty/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016)
+[![reward](https://make.fun/badge/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016/Richat1801/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016-entry/reward.svg)](https://make.fun/bounty/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016)
 
 > It works on my machine — SKIP_AUTH=1 has sat in my .env.local since March, so I shipped a login page I'd never met; Priya from Legal met it at 9:04.
 
